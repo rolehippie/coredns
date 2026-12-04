@@ -47,7 +47,7 @@ Target system architecture of the binary
 #### Default value
 
 ```YAML
-coredns_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+coredns_arch: "{{ {'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### coredns_default_zones
