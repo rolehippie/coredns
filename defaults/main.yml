@@ -4,7 +4,7 @@
 coredns_version: 1.15.0
 
 # @var coredns_arch:description: Target system architecture of the binary
-coredns_arch: "{{ {'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
+coredns_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'arm', 'loongarch64': 'loong64', 'mips': 'mips', 'mips64el': 'mips64le', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var coredns_download:description: URL to the archive of the release to install
 coredns_download: "https://github.com/coredns/coredns/releases/download/v{{ coredns_version }}/coredns_{{ coredns_version }}_linux_{{ coredns_arch }}.tgz"
