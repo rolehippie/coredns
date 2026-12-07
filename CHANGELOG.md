@@ -1,5 +1,40 @@
 # Changelog
 
+## [2.11.0](https://github.com/rolehippie/coredns/compare/v2.10.0...v2.11.0) (2026-12-07)
+
+* automated readme update [skip ci] ([d07c1ea](https://github.com/rolehippie/coredns/commit/d07c1ea9a0dc314d4fa18ec47834425c143bb704))
+* automated release update [skip ci] ([5185d48](https://github.com/rolehippie/coredns/commit/5185d48d80b43feba5274b9e2299f3b9653992da))
+* automated release update [skip ci] ([bbd742c](https://github.com/rolehippie/coredns/commit/bbd742c4293a11f4bb0735c7a03c3f03e3d93beb))
+* automated release update [skip ci] ([c0470df](https://github.com/rolehippie/coredns/commit/c0470dfd4b03dab53179bb51c4ec955b146e2d54))
+* automated release update [skip ci] ([9398bb5](https://github.com/rolehippie/coredns/commit/9398bb559a79de6458d5c1ff780703d0792ea7a2))
+
+### Features
+
+* extend arch detection list even more than before ([9564704](https://github.com/rolehippie/coredns/commit/9564704a345d8c9104da7efe411de69396844f53))
+
+### Bugfixes
+
+* select native CoreDNS archives on ppc64le and s390x ([5f61361](https://github.com/rolehippie/coredns/commit/5f61361d896de370c514692bfbeb4620ecea8cec))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#108](https://github.com/rolehippie/coredns/issues/108)) ([e8f659d](https://github.com/rolehippie/coredns/commit/e8f659d7e38f620a22f4d08e5a8677a5d1b1acef))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#118](https://github.com/rolehippie/coredns/issues/118)) ([4af2957](https://github.com/rolehippie/coredns/commit/4af29575df52a48de8954b9be7ac860dab6be7e4))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#112](https://github.com/rolehippie/coredns/issues/112)) ([7db737f](https://github.com/rolehippie/coredns/commit/7db737ff058b8af64f6e2a9e0b3506182cd3ac5c))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#114](https://github.com/rolehippie/coredns/issues/114)) ([389b8f1](https://github.com/rolehippie/coredns/commit/389b8f171e3077d45eb32bb6e7a0f143814f5f4e))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#110](https://github.com/rolehippie/coredns/issues/110)) ([57b09e5](https://github.com/rolehippie/coredns/commit/57b09e59dd46b5b4fed60d9cfcd5bb3207a28f6d))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#115](https://github.com/rolehippie/coredns/issues/115)) ([463ec1f](https://github.com/rolehippie/coredns/commit/463ec1faea9432f642c527c5f62243521f7d527b))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#111](https://github.com/rolehippie/coredns/issues/111)) ([54ef39d](https://github.com/rolehippie/coredns/commit/54ef39decc2795ed833463893b493772c10057bd))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#116](https://github.com/rolehippie/coredns/issues/116)) ([d724c0c](https://github.com/rolehippie/coredns/commit/d724c0c6663b9d54498c7482558901c7cb3a647a))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#121](https://github.com/rolehippie/coredns/issues/121)) ([d1c336f](https://github.com/rolehippie/coredns/commit/d1c336fd8d43f50c44a158da8381d3accda1ed17))
+* **mise:** update dependency prek to v0.5.10 ([#109](https://github.com/rolehippie/coredns/issues/109)) ([0662725](https://github.com/rolehippie/coredns/commit/0662725412999955a337937b65bb244d9149f08b))
+* **mise:** update dependency prek to v0.5.11 ([#113](https://github.com/rolehippie/coredns/issues/113)) ([8fdf85f](https://github.com/rolehippie/coredns/commit/8fdf85fd8042cf6283dbbc454c5c506bc23239c4))
+* **mise:** update dependency prek to v0.5.12 ([#117](https://github.com/rolehippie/coredns/issues/117)) ([be59430](https://github.com/rolehippie/coredns/commit/be59430e2e5f2476b80a60e0ab301ce2181d3114))
+* **mise:** update dependency prek to v0.5.9 ([#107](https://github.com/rolehippie/coredns/issues/107)) ([a463039](https://github.com/rolehippie/coredns/commit/a46303907e587d5fb4d275e3123598d150ff9be3))
+* **mise:** update dependency prek to v0.6.0 ([#119](https://github.com/rolehippie/coredns/issues/119)) ([5f1e290](https://github.com/rolehippie/coredns/commit/5f1e290ae40205d5994fd281b3528f20dc626583))
+* **mise:** update dependency prek to v0.6.1 ([#122](https://github.com/rolehippie/coredns/issues/122)) ([3c7b367](https://github.com/rolehippie/coredns/commit/3c7b367e9a562d2b77507916f668eb5226865fe9))
+* **mise:** update node.js to v26 ([#106](https://github.com/rolehippie/coredns/issues/106)) ([180b915](https://github.com/rolehippie/coredns/commit/180b91596b79ce9e7b737b5cb2c8e50809ff8ea8))
+
 ## [2.10.0](https://github.com/rolehippie/coredns/compare/v2.9.0...v2.10.0) (2026-10-26)
 
 ### Dependencies
